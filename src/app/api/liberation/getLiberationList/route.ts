@@ -28,6 +28,7 @@ const handler = async (request: NextRequest, authenticatedUserId: string): Promi
 
 		const liberationList = await prisma.liberation.findMany({
 			where: { userId: authenticatedUserId, server: server },
+			orderBy: { character: { level: 'desc' } },
 			select: {
 				id: true,
 				characterId: true,

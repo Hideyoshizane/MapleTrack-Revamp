@@ -37,6 +37,7 @@ const handler = async (request: NextRequest, authenticatedUserId: string): Promi
 						weeklyBosses: true,
 						totalGains: true,
 						characters: {
+							orderBy: { character: { level: 'desc' } },
 							select: {
 								characterId: true,
 								character: { select: { name: true, class: true, level: true } },
