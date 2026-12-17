@@ -9,6 +9,8 @@ const patterns: RemotePattern[] = [
 ];
 
 const nextConfig: NextConfig = {
+	agentRules: false,
+	experimental: { agentUpgrade: false },
 	images: { qualities: [75, 100], remotePatterns: patterns },
 	turbopack: {
 		rules: {

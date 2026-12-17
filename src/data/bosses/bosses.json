@@ -282,6 +282,16 @@
 		]
 	},
 	{
+		"name": "Bellona",
+		"img": "/assets/boss/bellona.webp",
+		"maxPartySize": 3,
+		"difficulties": [
+			{ "name": "Easy", "value": 233000000, "reset": "Weekly", "minLevel": 280 },
+			{ "name": "Normal", "value": 346080000, "reset": "Weekly", "minLevel": 280 },
+			{ "name": "Hard", "value": 840000000, "reset": "Weekly", "minLevel": 280 }
+		]
+	},
+	{
 		"name": "Limbo",
 		"img": "/assets/boss/limbo.webp",
 		"maxPartySize": 3,
