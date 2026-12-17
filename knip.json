@@ -3,7 +3,7 @@
 	"entry": ["src/auth.ts"],
 	"project": ["src/**/*.{ts,tsx}"],
 	"ignore": [],
-	"ignoreDependencies": ["eslint-config-next", "@svgr/webpack", "baseline-browser-mapping"],
+	"ignoreDependencies": ["@svgr/webpack", "baseline-browser-mapping"],
 	"ignoreBinaries": [],
 	"ignoreExportsUsedInFile": { "interface": true, "type": true, "enum": true },
 	"includeEntryExports": true,
