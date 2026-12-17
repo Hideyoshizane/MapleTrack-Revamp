@@ -44,7 +44,6 @@
 		"react-dom": "^19.3.1",
 		"react-hook-form": "^7.93.0",
 		"reserved-usernames": "^1.1.6",
-		"sass": "^2.1.0",
 		"sonner": "^2.0.8",
 		"zod": "^4.6.7"
 	},
@@ -75,6 +74,7 @@
 		"eslint-plugin-unused-imports": "^4.4.1",
 		"prettier": "^3.10.3",
 		"prisma": "^7.10.1",
+		"sass": "^1.109.0",
 		"stylelint": "^18.2.0",
 		"stylelint-config-css-modules": "^4.7.0",
 		"stylelint-config-standard": "^41.1.0",
